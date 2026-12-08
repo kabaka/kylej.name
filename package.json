@@ -17,8 +17,8 @@
   },
   "homepage": "https://github.com/kabaka/kylej.name#readme",
   "devDependencies": {
-    "eslint": "^6.6.0",
-    "gulp": "^4.0.2",
+    "eslint": "^10.16.0",
+    "gulp": "^5.0.1",
     "gulp-markdown": "^7.0.0",
     "gulp-rename": "^1.4.0",
     "gulp-tap": "^2.0.0",

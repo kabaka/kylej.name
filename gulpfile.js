@@ -43,6 +43,6 @@ exports.default = () => {
                 .pipe(gulp.dest('dist/'));
             }));
 
-    return gulp.src("src/static-assets/*")
+    return gulp.src("src/static-assets/*", { encoding: false })
         .pipe(gulp.dest('dist/static-assets/'));
 };
